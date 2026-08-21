@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="560" viewBox="0 0 860 560" font-family="Cascadia Code, Consolas, ui-monospace, monospace">
+  <rect width="860" height="560" rx="10" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+  <style>
+    .caret { animation: caret-blink 1.05s step-end infinite; }
+    @keyframes caret-blink { 50% { opacity: 0; } }
+  </style>
+  <clipPath id="clip-light"><rect width="860" height="560" rx="10"/></clipPath>
+  <g clip-path="url(#clip-light)">
+<rect width="860" height="36" fill="#f3f3f3"/>
+<text x="16" y="24" font-size="12" fill="#3b3b3b">profile.json — singhvigyat — Cursor</text>
+<rect x="770" y="16" width="10" height="1.5" fill="#6e6e6e"/>
+<rect x="800" y="13" width="10" height="10" fill="none" stroke="#6e6e6e" stroke-width="1.2"/>
+<path d="M 828 13 L 838 23 M 838 13 L 828 23" stroke="#6e6e6e" stroke-width="1.2"/>
+<rect y="36" width="36" height="524" fill="#f3f3f3"/>
+<rect x="10" y="78" width="16" height="16" rx="3" fill="none" stroke="#005fb8" stroke-width="1.5"/>
+<rect x="13" y="81" width="10" height="2" fill="#005fb8"/>
+<rect x="13" y="85" width="10" height="2" fill="#005fb8"/>
+<rect x="13" y="89" width="6" height="2" fill="#005fb8"/>
+<rect x="36" y="36" width="152" height="496" fill="#f3f3f3"/>
+<text x="48" y="56" font-size="10" fill="#6e6e6e">EXPLORER</text>
+<text x="48" y="78" font-size="12" fill="#3b3b3b">src</text>
+<text x="48" y="100" font-size="12" fill="#6e6e6e">  Main.java</text>
+<text x="48" y="122" font-size="12" fill="#6e6e6e">  app.py</text>
+<text x="48" y="144" font-size="12" fill="#6e6e6e">  main.cpp</text>
+<text x="48" y="166" font-size="12" fill="#6e6e6e">  server.js</text>
+<rect x="36" y="173" width="152" height="20" fill="#e4e6f1"/>
+<text x="48" y="188" font-size="12" fill="#3b3b3b">  profile.json</text>
+<rect x="188" y="36" width="672" height="32" fill="#f3f3f3"/>
+<text x="200" y="57" font-size="12" fill="#6e6e6e">Main.java</text>
+<text x="288" y="57" font-size="12" fill="#6e6e6e">app.py</text>
+<text x="360" y="57" font-size="12" fill="#6e6e6e">main.cpp</text>
+<rect x="436" y="36" width="110" height="32" fill="#ffffff"/>
+<rect x="436" y="66" width="110" height="2" fill="#0000ff"/>
+<text x="448" y="57" font-size="12" fill="#3b3b3b">profile.json</text>
+<rect x="188" y="68" width="672" height="340" fill="#ffffff"/>
+<rect x="188" y="177" width="672" height="20" fill="#f0f0f0"/>
+<text x="220" y="92" font-size="13" text-anchor="end" fill="#237893">1</text>
+<text x="232" y="92" font-size="13"><tspan fill="#000000">{</tspan></text>
+<text x="220" y="112" font-size="13" text-anchor="end" fill="#237893">2</text>
+<text x="232" y="112" font-size="13"><tspan fill="#001080">  "name": </tspan><tspan fill="#a31515">"Vigyat Singh"</tspan><tspan fill="#000000">,</tspan></text>
+<text x="220" y="132" font-size="13" text-anchor="end" fill="#237893">3</text>
+<text x="232" y="132" font-size="13"><tspan fill="#001080">  "role": </tspan><tspan fill="#a31515">"Final-year CSE"</tspan><tspan fill="#000000">,</tspan></text>
+<text x="220" y="152" font-size="13" text-anchor="end" fill="#237893">4</text>
+<text x="232" y="152" font-size="13"><tspan fill="#001080">  "college": </tspan><tspan fill="#a31515">"IIIT Pune"</tspan><tspan fill="#000000">,</tspan></text>
+<text x="220" y="172" font-size="13" text-anchor="end" fill="#237893">5</text>
+<text x="232" y="172" font-size="13"><tspan fill="#000000">  "now": {</tspan></text>
+<text x="220" y="192" font-size="13" text-anchor="end" fill="#0b216f">6</text>
+<text x="232" y="192" font-size="13"><tspan fill="#001080">    "building": </tspan><tspan fill="#a31515">"Argus"</tspan><tspan fill="#000000">,</tspan></text>
+<text x="220" y="212" font-size="13" text-anchor="end" fill="#237893">7</text>
+<text x="232" y="212" font-size="13"><tspan fill="#001080">    "learning": </tspan><tspan fill="#000000">[</tspan><tspan fill="#a31515">"Java"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Spring Boot"</tspan><tspan fill="#000000">],</tspan></text>
+<text x="220" y="232" font-size="13" text-anchor="end" fill="#237893">8</text>
+<text x="232" y="232" font-size="13"><tspan fill="#001080">    "exploring": </tspan><tspan fill="#000000">[</tspan><tspan fill="#a31515">"LLMs"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Gen AI"</tspan><tspan fill="#000000">],</tspan></text>
+<text x="220" y="252" font-size="13" text-anchor="end" fill="#237893">9</text>
+<text x="232" y="252" font-size="13"><tspan fill="#001080">    "seeking": </tspan><tspan fill="#a31515">"Internships and SWE roles"</tspan><tspan fill="#000000">,</tspan></text>
+<text x="220" y="272" font-size="13" text-anchor="end" fill="#237893">10</text>
+<text x="232" y="272" font-size="13"><tspan fill="#000000">  },</tspan></text>
+<text x="220" y="292" font-size="13" text-anchor="end" fill="#237893">11</text>
+<text x="232" y="292" font-size="13"><tspan fill="#000000">  "stack": {</tspan></text>
+<text x="220" y="312" font-size="13" text-anchor="end" fill="#237893">12</text>
+<text x="232" y="312" font-size="13"><tspan fill="#001080">    "languages": </tspan><tspan fill="#000000">[</tspan><tspan fill="#a31515">"C++"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Java"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Python"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"JavaScript"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"TypeScript"</tspan><tspan fill="#000000">],</tspan></text>
+<text x="220" y="332" font-size="13" text-anchor="end" fill="#237893">13</text>
+<text x="232" y="332" font-size="13"><tspan fill="#001080">    "tools": </tspan><tspan fill="#000000">[</tspan><tspan fill="#a31515">"Node"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Express"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"FastAPI"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Spring"</tspan><tspan fill="#000000">],</tspan></text>
+<text x="220" y="352" font-size="13" text-anchor="end" fill="#237893">14</text>
+<text x="232" y="352" font-size="13"><tspan fill="#001080">    "infra": </tspan><tspan fill="#000000">[</tspan><tspan fill="#a31515">"AWS"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"MongoDB"</tspan><tspan fill="#000000">, </tspan><tspan fill="#a31515">"Postgres"</tspan><tspan fill="#000000">]</tspan></text>
+<text x="220" y="372" font-size="13" text-anchor="end" fill="#237893">15</text>
+<text x="232" y="372" font-size="13"><tspan fill="#000000">  }</tspan></text>
+<text x="220" y="392" font-size="13" text-anchor="end" fill="#237893">16</text>
+<text x="232" y="392" font-size="13"><tspan fill="#000000">}</tspan></text>
+<rect class="caret" x="400" y="180" width="1.5" height="14" fill="#000000"/>
+<rect x="188" y="408" width="672" height="24" fill="#f3f3f3"/>
+<text x="204" y="424" font-size="11" fill="#3b3b3b">TERMINAL</text>
+<text x="276" y="424" font-size="11" fill="#6e6e6e">powershell</text>
+<rect x="188" y="432" width="672" height="100" fill="#ffffff"/>
+<text x="204" y="454" font-size="12"><tspan fill="#267f99">PS D:\dev\src&gt; </tspan><tspan fill="#000000">Get-ChildItem -Name</tspan></text>
+<text x="204" y="472" font-size="12"><tspan fill="#000000">Main.java    app.py    main.cpp</tspan></text>
+<text x="204" y="490" font-size="12"><tspan fill="#000000">server.js    profile.json</tspan></text>
+<text x="204" y="508" font-size="12"><tspan fill="#267f99">PS D:\dev\src&gt; </tspan></text>
+<rect y="532" width="860" height="28" fill="#007acc"/>
+<text x="16" y="550" font-size="11" fill="#ffffff">main*</text>
+<text x="200" y="550" font-size="11" fill="#ffffff">JSON</text>
+<text x="400" y="550" font-size="11" fill="#ffffff">Ln 6, Col 18</text>
+<text x="560" y="550" font-size="11" fill="#ffffff">UTF-8</text>
+<text x="640" y="550" font-size="11" fill="#ffffff">CRLF</text>
+<text x="720" y="550" font-size="11" fill="#ffffff">Spaces: 2</text>
+  </g>
+</svg>
